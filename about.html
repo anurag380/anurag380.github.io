@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About | Anurag V</title>
+<meta name="description" content="About Anurag V, a Full Stack Python/Django Developer in Kerala, India.">
+<link rel="canonical" href="https://anurag380.github.io/about.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+  :root { --bg:#faf6ef; --card:#fffdf9; --text:#231f33; --muted:#655f75; --a:#c2482b; --b:#4b3fb5; --line:#e8dfd0; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; scroll-padding-top:4.5rem; }
+  body { font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.7; overflow-x:hidden; }
+  body::before, body::after { content:""; position:fixed; z-index:-1; width:55vmax; height:55vmax; border-radius:50%; filter:blur(100px); opacity:.18; animation:drift 18s ease-in-out infinite alternate; }
+  body::before { background:var(--b); top:-20vmax; right:-15vmax; }
+  body::after { background:var(--a); bottom:-25vmax; left:-20vmax; animation-delay:-9s; }
+  @keyframes drift { to { transform:translate(6vmax,5vmax) scale(1.1); } }
+  .wrap { max-width:1000px; margin:auto; padding:0 1.25rem; }
+  a { color:var(--a); }
+  nav { position:sticky; top:0; z-index:10; backdrop-filter:blur(14px); background:rgba(250,246,239,.85); border-bottom:1px solid var(--line); }
+  nav .wrap { display:flex; flex-wrap:wrap; justify-content:center; gap:1.75rem; padding-top:.9rem; padding-bottom:.9rem; }
+  nav a { color:var(--muted); text-decoration:none; font-size:.93rem; transition:color .2s; }
+  nav a:hover { color:var(--a); }
+  header { min-height:80vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:4rem 0; }
+  .avatar { width:110px; height:110px; border-radius:50%; display:grid; place-items:center; font-size:2.2rem; font-weight:700; color:#fff; background:linear-gradient(135deg,var(--a),var(--b)); box-shadow:0 0 0 8px rgba(124,140,255,.12),0 20px 60px rgba(79,209,197,.3); margin-bottom:1.75rem; }
+  h1 { font-size:clamp(2.8rem,10vw,5rem); line-height:1.1; letter-spacing:-.02em; background:linear-gradient(90deg,var(--text),var(--a),var(--b),var(--text)); background-size:300% 100%; -webkit-background-clip:text; background-clip:text; color:transparent; animation:shine 9s linear infinite; }
+  @keyframes shine { to { background-position:-300% 0; } }
+  .role { font-size:clamp(1.1rem,3.5vw,1.5rem); font-weight:600; margin:.6rem 0 1rem; }
+  .intro { color:var(--muted); max-width:620px; }
+  .buttons { display:flex; flex-wrap:wrap; justify-content:center; gap:.9rem; margin-top:2rem; }
+  .btn { padding:.7rem 1.7rem; border:1px solid var(--line); border-radius:99px; text-decoration:none; font-weight:600; color:var(--text); background:var(--card); transition:transform .25s, box-shadow .25s, border-color .25s; }
+  .btn:hover { transform:translateY(-3px); border-color:var(--a); box-shadow:0 10px 30px rgba(194,72,43,.22); }
+  .btn.main { border:0; color:#fff; background:linear-gradient(90deg,var(--a),var(--b)); }
+  .stats { display:flex; flex-wrap:wrap; justify-content:center; gap:3rem; margin-top:3rem; color:var(--muted); font-size:.9rem; }
+  .stats strong { display:block; font-size:1.8rem; color:var(--text); }
+  section { padding:3.5rem 0; }
+  h2 { font-size:1.9rem; text-align:center; margin-bottom:2.25rem; }
+  h2::after { content:""; display:block; width:60px; height:4px; border-radius:4px; margin:.6rem auto 0; background:linear-gradient(90deg,var(--a),var(--b)); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:1.25rem; }
+  #skills .grid { grid-template-columns:repeat(auto-fit,minmax(360px,1fr)); }
+  @media (max-width:480px) { #skills .grid { grid-template-columns:1fr; } }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:1.5rem; transition:transform .3s, border-color .3s, box-shadow .3s; }
+  .card:hover { transform:translateY(-6px); border-color:var(--b); box-shadow:0 18px 40px rgba(75,63,181,.14); }
+  .card h3 { margin-bottom:.75rem; font-size:1.08rem; }
+  .card p, .meta { color:var(--muted); }
+  .chips { display:flex; flex-wrap:wrap; gap:.5rem; list-style:none; }
+  .chips li { font-size:.85rem; padding:.25rem .75rem; border-radius:99px; border:1px solid var(--line); background:rgba(75,63,181,.08); }
+  .timeline { border-left:2px solid var(--line); padding-left:1.75rem; }
+  .item { position:relative; margin-bottom:1.5rem; }
+  .item::before { content:""; position:absolute; left:calc(-1.75rem - 8px); top:1.75rem; width:14px; height:14px; border-radius:50%; background:var(--a); box-shadow:0 0 0 5px rgba(194,72,43,.18); }
+  .item ul { padding-left:1.2rem; margin-top:.75rem; }
+  .item li { margin-bottom:.35rem; }
+  .item li::marker { color:var(--a); }
+  #contact { text-align:center; }
+  #contact p { color:var(--muted); margin-bottom:1.25rem; }
+  footer { border-top:1px solid var(--line); padding:1.5rem 0; margin-top:2rem; text-align:center; color:var(--muted); font-size:.9rem; }
+  .reveal { opacity:0; transform:translateY(30px); transition:opacity .7s, transform .7s; }
+  .reveal.show { opacity:1; transform:none; }
+  header .hero { display:grid; grid-template-columns:1.1fr .9fr; gap:3rem; align-items:center; width:100%; text-align:left; }
+  header .hero .intro { margin:0; }
+  header .hero .buttons { justify-content:flex-start; }
+  .about { max-width:720px; margin:auto; text-align:center; color:var(--muted); font-size:1.08rem; }
+  .featured { padding:2rem; margin-bottom:1.25rem; }
+  .featured h3 { font-size:1.6rem; }
+  .featured .chips { margin:1.25rem 0 1.5rem; }
+  .featured .btn { display:inline-block; }
+  @media (max-width:800px) { header .hero { grid-template-columns:1fr; text-align:center; } header .hero .buttons { justify-content:center; } }
+  h1, h2, .featured h3 { font-family:Georgia,"Times New Roman",serif; }
+  .badge { justify-self:center; width:min(100%,300px); text-align:center; background:var(--card); border:1px solid var(--line); border-radius:22px; overflow:hidden; box-shadow:0 30px 60px rgba(75,63,181,.18); transform:rotate(3deg); transition:transform .4s; }
+  .badge:hover { transform:rotate(0) translateY(-6px); }
+    .badge-top { padding:1rem; color:#fff; background:linear-gradient(120deg,var(--a),var(--b)); font-size:.8rem; font-weight:700; letter-spacing:.2em; }
+  .badge-photo { width:96px; height:96px; margin:1.5rem auto .75rem; border-radius:50%; display:grid; place-items:center; background:rgba(75,63,181,.1); color:var(--b); font:700 2rem Georgia,serif; }
+  .badge strong { display:block; font:700 1.35rem Georgia,serif; }
+  .badge p { color:var(--muted); font-size:.9rem; }
+  .badge dl { display:grid; grid-template-columns:auto auto; justify-content:space-between; gap:.35rem 1rem; margin:1.25rem 1.5rem 1.5rem; padding-top:1rem; border-top:1px dashed var(--line); font-size:.85rem; text-align:left; }
+  .badge dt { color:var(--muted); } .badge dd { font-weight:600; text-align:right; }
+  #contact .where { margin:1.5rem 0 0; }
+  #contact .buttons { margin-top:1.25rem; }
+  .progress { position:fixed; top:0; left:0; height:4px; width:100%; z-index:20; transform-origin:0 50%; transform:scaleX(0); background:linear-gradient(90deg,var(--a),var(--b)); }
+  nav a.active { color:var(--a); font-weight:600; }
+  .item.reveal { transform:translateX(-60px); }
+  .item.reveal.show { transform:none; }
+  .theme { background:none; border:1px solid var(--line); border-radius:99px; width:2.1rem; height:2.1rem; cursor:pointer; color:var(--text); font-size:1rem; line-height:1; margin:-.25rem 0; }
+  :root[data-theme="dark"] { --bg:#15121f; --card:#1e1a2c; --text:#f1ecf7; --muted:#aca5bd; --a:#ff8a65; --b:#a79bff; --line:#332d45; color-scheme:dark; }
+  :root[data-theme="dark"] nav { background:rgba(21,18,31,.85); }
+  :root[data-theme="dark"] .btn.main, :root[data-theme="dark"] .badge-top { color:#15121f; }
+  :root[data-theme="dark"] .chips li, :root[data-theme="dark"] .badge-photo { background:rgba(167,155,255,.14); }
+  .langs { list-style:none; max-width:400px; margin:auto; padding:.25rem 1.1rem; }
+  .langs li { display:flex; align-items:center; gap:.75rem; padding:.55rem 0; border-top:1px solid var(--line); }
+  .langs li:first-child { border-top:0; }
+  .langs b { width:2rem; height:2rem; display:grid; place-items:center; border-radius:50%; border:1px solid var(--a); color:var(--a); font-size:.95rem; }
+  .langs span { margin-left:auto; color:var(--muted); font-size:.85rem; }
+  @media (prefers-reduced-motion:reduce) { *, *::before, *::after { animation:none !important; transition:none !important; } html { scroll-behavior:auto; } }
+  .ico { width:1.1em; height:1.1em; vertical-align:-.18em; margin-right:.5rem; }
+  .theme { display:inline-grid; place-items:center; }
+  .theme svg { width:1.1rem; height:1.1rem; }
+  .theme .sun, :root[data-theme="dark"] .theme .moon { display:none; }
+  :root[data-theme="dark"] .theme .sun { display:block; }
+  @media (max-width:640px) { nav .wrap { gap:1rem; } nav a .ico { display:none; } }
+  img.badge-photo { display:block; width:170px; height:170px; object-fit:cover; border:4px solid var(--card); box-shadow:0 0 0 2px var(--a); }
+  .ico.pdf { width:1.2em; height:1.2em; vertical-align:-.22em; }
+  .btn.resume { border:2px solid var(--a); color:var(--a); }
+  .year { display:inline-block; font-size:.8rem; font-weight:700; color:var(--a); border:1px solid var(--a); border-radius:99px; padding:0 .7rem; margin-bottom:.75rem; }
+  .grade { margin-top:.5rem; font-weight:600; color:var(--a); }
+  .card h3:has(.hicon) { display:flex; align-items:center; }
+  .hicon { flex:none; width:2.1rem; height:2.1rem; padding:.4rem; margin-right:.7rem; vertical-align:middle; color:var(--a); background:rgba(194,72,43,.1); border-radius:10px; }
+  .about { font-size:1.15rem; }
+  .about + .about { margin-top:1rem; }
+  .pillars { margin-top:2.25rem; text-align:center; }
+  .groups { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1.5rem; margin-top:1.25rem; padding-top:1.25rem; border-top:1px solid var(--line); }
+  .groups h4 { color:var(--a); }
+  .langs { font-size:.92rem; }
+  .pillars h3:has(.hicon) { justify-content:center; }
+</style>
+<style>h1.page { font-size:2.4rem; text-align:center; margin-bottom:2rem; }</style>
+<script>
+  try { if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (e) {}
+</script>
+</head>
+<body>
+<nav><div class="wrap"><a href="./">← Portfolio</a><a href="about.html">About</a><a href="contact.html">Contact</a></div></nav>
+<main class="wrap">
+  <section id="about">
+    <h1 class="page">About Me</h1>
+    <p class="about">I build the parts of HR software that companies depend on every day: who can see what, how people sign in, and which tasks run on their own. I started in electronics and moved into software, and today I'm one of the lead developers of Horilla HR.</p>
+    <p class="about">My day-to-day work is in Python and Django, from the database to the screen. I turn client requirements into working features, connect HR software with tools such as Microsoft Entra ID, LDAP and Power Automate, and look after security along the way.</p>
+    <div class="grid pillars">
+      <div class="card"><h3><svg class="hicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg>Build</h3><p>Features across HR modules, from recruitment and onboarding to payroll and performance.</p></div>
+      <div class="card"><h3><svg class="hicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg>Connect</h3><p>Single sign-on, directory authentication, webhooks and data migration.</p></div>
+      <div class="card"><h3><svg class="hicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/></svg>Protect</h3><p>Access control, security testing and safer file uploads.</p></div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© Anurag V · <a href="./">Home</a> · <a href="about.html">About</a> · <a href="contact.html">Contact</a> · <a href="llms.txt">llms.txt</a></div></footer>
+</body>
+</html>

@@ -5,6 +5,8 @@
 ## Pages
 
 - [Portfolio](https://anurag380.github.io/): About, skills, work on Horilla HR, experience, education and contact details.
+- [About](https://anurag380.github.io/about.html): Background and focus areas.
+- [Contact](https://anurag380.github.io/contact.html): Email, phone and profile links.
 - [Resume (PDF)](https://anurag380.github.io/resume.pdf): Full resume.
 
 ## Links
