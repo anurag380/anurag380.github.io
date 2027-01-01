@@ -5,6 +5,47 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Anurag V | Full Stack Python/Django Developer</title>
 <meta name="description" content="Anurag V, Full Stack Python/Django Developer in Kerala, India. 3.5+ years on enterprise HRMS applications.">
+<link rel="canonical" href="https://anurag380.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://anurag380.github.io/#website",
+      "url": "https://anurag380.github.io/",
+      "name": "Anurag V",
+      "about": {
+        "@id": "https://anurag380.github.io/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://anurag380.github.io/#person",
+      "name": "Anurag V",
+      "url": "https://anurag380.github.io/",
+      "image": "https://anurag380.github.io/photo.jpg",
+      "jobTitle": "Full Stack Python/Django Developer",
+      "description": "Full Stack Python/Django Developer in Kerala, India. 3.5+ years on enterprise HRMS applications.",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Cybrosys Technologies"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kannur",
+        "addressRegion": "Kerala",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://github.com/anurag380",
+        "https://www.linkedin.com/in/anurag-v-591943141"
+      ]
+    }
+  ]
+}
+</script>
 <style>
   :root { --bg:#faf6ef; --card:#fffdf9; --text:#231f33; --muted:#655f75; --a:#c2482b; --b:#4b3fb5; --line:#e8dfd0; }
   * { box-sizing:border-box; margin:0; padding:0; }
@@ -84,6 +125,11 @@
   :root[data-theme="dark"] nav { background:rgba(21,18,31,.85); }
   :root[data-theme="dark"] .btn.main, :root[data-theme="dark"] .badge-top { color:#15121f; }
   :root[data-theme="dark"] .chips li, :root[data-theme="dark"] .badge-photo { background:rgba(167,155,255,.14); }
+  .langs { list-style:none; max-width:400px; margin:auto; padding:.25rem 1.1rem; }
+  .langs li { display:flex; align-items:center; gap:.75rem; padding:.55rem 0; border-top:1px solid var(--line); }
+  .langs li:first-child { border-top:0; }
+  .langs b { width:2rem; height:2rem; display:grid; place-items:center; border-radius:50%; border:1px solid var(--a); color:var(--a); font-size:.95rem; }
+  .langs span { margin-left:auto; color:var(--muted); font-size:.85rem; }
   @media (prefers-reduced-motion:reduce) { *, *::before, *::after { animation:none !important; transition:none !important; } html { scroll-behavior:auto; } }
   .ico { width:1.1em; height:1.1em; vertical-align:-.18em; margin-right:.5rem; }
   .theme { display:inline-grid; place-items:center; }
@@ -94,6 +140,17 @@
   img.badge-photo { display:block; width:170px; height:170px; object-fit:cover; border:4px solid var(--card); box-shadow:0 0 0 2px var(--a); }
   .ico.pdf { width:1.2em; height:1.2em; vertical-align:-.22em; }
   .btn.resume { border:2px solid var(--a); color:var(--a); }
+  .year { display:inline-block; font-size:.8rem; font-weight:700; color:var(--a); border:1px solid var(--a); border-radius:99px; padding:0 .7rem; margin-bottom:.75rem; }
+  .grade { margin-top:.5rem; font-weight:600; color:var(--a); }
+  .card h3:has(.hicon) { display:flex; align-items:center; }
+  .hicon { flex:none; width:2.1rem; height:2.1rem; padding:.4rem; margin-right:.7rem; vertical-align:middle; color:var(--a); background:rgba(194,72,43,.1); border-radius:10px; }
+  .about { font-size:1.15rem; }
+  .about + .about { margin-top:1rem; }
+  .pillars { margin-top:2.25rem; text-align:center; }
+  .groups { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1.5rem; margin-top:1.25rem; padding-top:1.25rem; border-top:1px solid var(--line); }
+  .groups h4 { color:var(--a); }
+  .langs { font-size:.92rem; }
+  .pillars h3:has(.hicon) { justify-content:center; }
 </style>
 <script>
   try { if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (e) {}
@@ -149,15 +206,21 @@
   <section id="about">
     <h2>About Me</h2>
     <p class="about">I build the parts of HR software that companies depend on every day: who can see what, how people sign in, and which tasks run on their own. I started in electronics and moved into software, and today I'm one of the lead developers of Horilla HR.</p>
+    <p class="about">My day-to-day work is in Python and Django, from the database to the screen. I turn client requirements into working features, connect HR software with tools such as Microsoft Entra ID, LDAP and Power Automate, and look after security along the way.</p>
+    <div class="grid pillars">
+      <div class="card"><h3><svg class="hicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg>Build</h3><p>Features across HR modules, from recruitment and onboarding to payroll and performance.</p></div>
+      <div class="card"><h3><svg class="hicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg>Connect</h3><p>Single sign-on, directory authentication, webhooks and data migration.</p></div>
+      <div class="card"><h3><svg class="hicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/></svg>Protect</h3><p>Access control, security testing and safer file uploads.</p></div>
+    </div>
   </section>
 
   <section id="skills">
     <h2>Technical Skills</h2>
     <div class="grid">
-      <div class="card"><h3>Backend</h3><ul class="chips"><li>Python</li><li>Django (ORM, class-based views)</li><li>Django REST Framework</li><li>SQL</li><li>PostgreSQL</li><li>SQLite</li></ul></div>
-      <div class="card"><h3>Frontend</h3><ul class="chips"><li>HTML5</li><li>CSS</li><li>JavaScript</li><li>HTMX</li><li>Alpine.js</li><li>jQuery</li><li>Bootstrap</li><li>Tailwind CSS</li><li>Select2</li></ul></div>
-      <div class="card"><h3>Integrations</h3><ul class="chips"><li>Microsoft Entra ID</li><li>Graph API</li><li>OAuth</li><li>LDAP</li><li>Active Directory</li><li>webhooks</li><li>Power Automate</li></ul></div>
-      <div class="card"><h3>Security and tools</h3><ul class="chips"><li>Burp Suite</li><li>fail2ban</li><li>Bleach</li><li>Git</li><li>Linux</li><li>SSH</li><li>Postman</li><li>Thunder Client</li><li>Beeceptor</li></ul></div>
+      <div class="card"><h3><svg class="hicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>Backend</h3><ul class="chips"><li>Python</li><li>Django (ORM, class-based views)</li><li>Django REST Framework</li><li>SQL</li><li>PostgreSQL</li><li>SQLite</li></ul></div>
+      <div class="card"><h3><svg class="hicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Frontend</h3><ul class="chips"><li>HTML5</li><li>CSS</li><li>JavaScript</li><li>HTMX</li><li>Alpine.js</li><li>jQuery</li><li>Bootstrap</li><li>Tailwind CSS</li><li>Select2</li></ul></div>
+      <div class="card"><h3><svg class="hicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4"/></svg>Integrations</h3><ul class="chips"><li>Microsoft Entra ID</li><li>Graph API</li><li>OAuth</li><li>LDAP</li><li>Active Directory</li><li>webhooks</li><li>Power Automate</li></ul></div>
+      <div class="card"><h3><svg class="hicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6zM9 12l2 2 4-4"/></svg>Security and tools</h3><ul class="chips"><li>Burp Suite</li><li>fail2ban</li><li>Bleach</li><li>Git</li><li>Linux</li><li>SSH</li><li>Postman</li><li>Thunder Client</li><li>Beeceptor</li></ul></div>
     </div>
   </section>
 
@@ -170,12 +233,12 @@
       <a class="btn main" href="https://github.com/horilla/horilla-hr"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.160 19.49c.5.090.68-.220.68-.480v-1.700c-2.780.6-3.370-1.340-3.370-1.340-.450-1.160-1.110-1.470-1.110-1.470-.910-.620.070-.610.070-.610 1 .070 1.530 1.030 1.530 1.030.890 1.530 2.340 1.090 2.910.830.090-.650.350-1.090.630-1.340-2.220-.250-4.560-1.110-4.560-4.940 0-1.090.390-1.990 1.030-2.690-.100-.250-.450-1.270.100-2.650 0 0 .840-.270 2.750 1.030a9.600 9.600 0 0 1 5 0c1.910-1.300 2.750-1.030 2.750-1.030.550 1.380.200 2.400.100 2.650.640.700 1.030 1.600 1.030 2.690 0 3.840-2.340 4.690-4.570 4.930.360.310.680.920.680 1.850V21c0 .270.180.580.690.480A10 10 0 0 0 12 2z"/></svg>View on GitHub</a>
     </div>
     <div class="grid">
-      <div class="card"><h3>Single sign-on</h3><p>Microsoft Entra ID and Graph API sign-on, with employee profile and manager data synced at login.</p></div>
-      <div class="card"><h3>Directory authentication</h3><p>LDAP and Active Directory, including Apache Directory integration and user transfer commands.</p></div>
-      <div class="card"><h3>Workflow automation</h3><p>Configurable webhooks and Power Automate flows for interview invitations, performance meetings and feedback.</p></div>
-      <div class="card"><h3>Keka migration</h3><p>A data migration wizard with a mock server and tests.</p></div>
-      <div class="card"><h3>Access control</h3><p>Employee visibility by reporting line and user group, with own-record permissions.</p></div>
-      <div class="card"><h3>Cloud backups</h3><p>Automated Horilla Cloud database backups to Amazon S3, Google Drive and local storage.</p></div>
+      <div class="card"><h3><svg class="hicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M16 7l3 3"/></svg>Single sign-on</h3><p>Microsoft Entra ID and Graph API sign-on, with employee profile and manager data synced at login.</p></div>
+      <div class="card"><h3><svg class="hicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M16 4a4 4 0 0 1 0 8M18 15c2.5.5 4 2.5 4 6"/></svg>Directory authentication</h3><p>LDAP and Active Directory, including Apache Directory integration and user transfer commands.</p></div>
+      <div class="card"><h3><svg class="hicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Workflow automation</h3><p>Configurable webhooks and Power Automate flows for interview invitations, performance meetings and feedback.</p></div>
+      <div class="card"><h3><svg class="hicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h15l-4-4M20 16H5l4 4"/></svg>Keka migration</h3><p>A data migration wizard with a mock server and tests.</p></div>
+      <div class="card"><h3><svg class="hicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Access control</h3><p>Employee visibility by reporting line and user group, with own-record permissions.</p></div>
+      <div class="card"><h3><svg class="hicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a5 5 0 0 1-.5-10 6 6 0 0 1 11.5 1.5A4.5 4.5 0 0 1 17 18zM12 10v6M9.500 12.500 12 10l2.500 2.500"/></svg>Cloud backups</h3><p>Automated Horilla Cloud database backups to Amazon S3, Google Drive and local storage.</p></div>
     </div>
   </section>
 
@@ -183,28 +246,49 @@
     <h2>Experience</h2>
     <div class="timeline">
       <div class="item card">
-    <h3>Python/Django Developer (Lead Developer, Horilla HR)</h3>
+    <h3><svg class="hicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V5h6v3M3 13h18"/></svg>Python/Django Developer (Lead Developer, Horilla HR)</h3>
     <p class="meta">Cybrosys Technologies, Kozhikode · May 2023 – Present</p>
-    <ul>
-      <li>Develop features across all HRMS modules, from recruitment to payroll and performance</li>
-      <li>Turn client requirements into custom features and deploy updates to client servers</li>
-      <li>Work on integrations, access control and application security</li>
-    </ul>
+    <div class="groups">
+        <div><h4>Product development</h4><ul>
+          <li>Develop features across all HRMS modules</li>
+          <li>Build reusable components with Django class-based views, ORM and custom signals</li>
+          <li>Delivered interview scheduling, disciplinary actions, announcements and notifications</li>
+          <li>Built payslip PDF and email delivery, and Excel, PDF and CSV reports</li>
+        </ul></div>
+        <div><h4>Integrations</h4><ul>
+          <li>Enterprise single sign-on with Microsoft Entra ID and Graph API</li>
+          <li>LDAP and Active Directory authentication</li>
+          <li>Webhooks and Power Automate workflows</li>
+        </ul></div>
+        <div><h4>Security and operations</h4><ul>
+          <li>Fixed access and authorization flaws, tested with Burp Suite</li>
+          <li>Deploy updates to client servers, with backups and migrations</li>
+          <li>Automated database backups to Amazon S3 and Google Drive</li>
+        </ul></div>
+      </div>
       </div>
       <div class="item card">
-    <h3>Apprentice (Electronics)</h3>
+    <h3><svg class="hicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>Apprentice (Electronics)</h3>
     <p class="meta">Bharat Electronics Limited, Bangalore · 2018 – 2019</p>
       </div>
     </div>
   </section>
 
   <section id="education">
-    <h2>Education and Languages</h2>
-    <ul>
-      <li><strong>Bachelor of Computer Applications (BCA)</strong>, Bharathiar University, 2021</li>
-      <li><strong>Diploma in Electronics</strong>, Board of Technical Education, Kerala, 2018</li>
-      <li>English (fluent), Hindi (proficient), Malayalam (native)</li>
-    </ul>
+    <h2>Education</h2>
+        <div class="timeline">
+          <div class="item card"><span class="year">2021</span><h3><svg class="hicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5zM6 11.5V16c3 3 9 3 12 0v-4.5"/></svg>Bachelor of Computer Applications (BCA)</h3><p class="meta">Bharathiar University</p></div>
+          <div class="item card"><span class="year">2018</span><h3><svg class="hicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>Diploma in Electronics</h3><p class="meta">Board of Technical Education, Kerala</p><p class="grade">First Class with Distinction · CGPA 8.63</p></div>
+        </div>
+  </section>
+
+  <section id="languages">
+    <h2>Languages</h2>
+        <ul class="card langs">
+          <li><b lang="ml" aria-hidden="true">അ</b><strong>Malayalam</strong><span>Native</span></li>
+          <li><b lang="en" aria-hidden="true">A</b><strong>English</strong><span>Fluent</span></li>
+          <li><b lang="hi" aria-hidden="true">अ</b><strong>Hindi</strong><span>Proficient</span></li>
+        </ul>
   </section>
 
   <section id="contact">

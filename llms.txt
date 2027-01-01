@@ -1,0 +1,14 @@
+# Anurag V
+
+> Anurag V is a Full Stack Python/Django Developer in Kerala, India, with 3.5+ years on enterprise HRMS applications and one of the lead developers of Horilla HR.
+
+## Pages
+
+- [Portfolio](https://anurag380.github.io/): About, skills, work on Horilla HR, experience, education and contact details.
+- [Resume (PDF)](https://anurag380.github.io/resume.pdf): Full resume.
+
+## Links
+
+- [GitHub](https://github.com/anurag380): Personal repositories.
+- [LinkedIn](https://www.linkedin.com/in/anurag-v-591943141): Professional profile.
+- [Horilla HR](https://github.com/horilla/horilla-hr): The open-source HR software Anurag works on.
